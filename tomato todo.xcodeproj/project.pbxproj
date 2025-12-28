@@ -1,0 +1,687 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		75181F6D2EF5C8200022EA80 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 75181F6C2EF5C8200022EA80 /* WidgetKit.framework */; };
+		75181F6F2EF5C8200022EA80 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 75181F6E2EF5C8200022EA80 /* SwiftUI.framework */; };
+		75181F802EF5C8210022EA80 /* TomatoWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 75181F6A2EF5C8200022EA80 /* TomatoWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		75F13A802EFE257900A1AD84 /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 75F13A7F2EFE257900A1AD84 /* Auth */; };
+		75F13A822EFE257900A1AD84 /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = 75F13A812EFE257900A1AD84 /* Functions */; };
+		75F13A842EFE257900A1AD84 /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = 75F13A832EFE257900A1AD84 /* PostgREST */; };
+		75F13A862EFE257900A1AD84 /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = 75F13A852EFE257900A1AD84 /* Realtime */; };
+		75F13A882EFE257900A1AD84 /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = 75F13A872EFE257900A1AD84 /* Storage */; };
+		75F13A8A2EFE259800A1AD84 /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 75F13A892EFE259800A1AD84 /* Auth */; };
+		75F13A8C2EFE259800A1AD84 /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = 75F13A8B2EFE259800A1AD84 /* Functions */; };
+		75F13A8E2EFE259800A1AD84 /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = 75F13A8D2EFE259800A1AD84 /* PostgREST */; };
+		75F13A902EFE259800A1AD84 /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = 75F13A8F2EFE259800A1AD84 /* Realtime */; };
+		75F13A922EFE259800A1AD84 /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = 75F13A912EFE259800A1AD84 /* Storage */; };
+		75F13A942EFE263600A1AD84 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 75F13A932EFE263600A1AD84 /* Supabase */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		75181F7E2EF5C8210022EA80 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 753C9EA62EF5076E004795E1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 75181F692EF5C8200022EA80;
+			remoteInfo = TomatoWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		75181F852EF5C8210022EA80 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				75181F802EF5C8210022EA80 /* TomatoWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		75181F6A2EF5C8200022EA80 /* TomatoWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TomatoWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		75181F6C2EF5C8200022EA80 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		75181F6E2EF5C8200022EA80 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		753C9EAE2EF5076E004795E1 /* tomato todo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "tomato todo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		75181F812EF5C8210022EA80 /* Exceptions for "TomatoWidget" folder in "TomatoWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 75181F692EF5C8200022EA80 /* TomatoWidgetExtension */;
+		};
+		75181F8E2EF5C9D30022EA80 /* Exceptions for "tomato todo" folder in "TomatoWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				TomatoAttributes.swift,
+			);
+			target = 75181F692EF5C8200022EA80 /* TomatoWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		75181F702EF5C8200022EA80 /* TomatoWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				75181F812EF5C8210022EA80 /* Exceptions for "TomatoWidget" folder in "TomatoWidgetExtension" target */,
+			);
+			path = TomatoWidget;
+			sourceTree = "<group>";
+		};
+		753C9EB02EF5076E004795E1 /* tomato todo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				75181F8E2EF5C9D30022EA80 /* Exceptions for "tomato todo" folder in "TomatoWidgetExtension" target */,
+			);
+			path = "tomato todo";
+			sourceTree = "<group>";
+		};
+		753C9EBE2EF50770004795E1 /* tomato todoTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "tomato todoTests";
+			sourceTree = "<group>";
+		};
+		753C9EC82EF50770004795E1 /* tomato todoUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "tomato todoUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		75181F672EF5C8200022EA80 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				75181F6F2EF5C8200022EA80 /* SwiftUI.framework in Frameworks */,
+				75181F6D2EF5C8200022EA80 /* WidgetKit.framework in Frameworks */,
+				75F13A922EFE259800A1AD84 /* Storage in Frameworks */,
+				75F13A8C2EFE259800A1AD84 /* Functions in Frameworks */,
+				75F13A902EFE259800A1AD84 /* Realtime in Frameworks */,
+				75F13A8A2EFE259800A1AD84 /* Auth in Frameworks */,
+				75F13A8E2EFE259800A1AD84 /* PostgREST in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		753C9EAB2EF5076E004795E1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				75F13A842EFE257900A1AD84 /* PostgREST in Frameworks */,
+				75F13A822EFE257900A1AD84 /* Functions in Frameworks */,
+				75F13A942EFE263600A1AD84 /* Supabase in Frameworks */,
+				75F13A802EFE257900A1AD84 /* Auth in Frameworks */,
+				75F13A882EFE257900A1AD84 /* Storage in Frameworks */,
+				75F13A862EFE257900A1AD84 /* Realtime in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		75181F6B2EF5C8200022EA80 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				75181F6C2EF5C8200022EA80 /* WidgetKit.framework */,
+				75181F6E2EF5C8200022EA80 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		753C9EA52EF5076E004795E1 = {
+			isa = PBXGroup;
+			children = (
+				753C9EB02EF5076E004795E1 /* tomato todo */,
+				753C9EBE2EF50770004795E1 /* tomato todoTests */,
+				753C9EC82EF50770004795E1 /* tomato todoUITests */,
+				75181F702EF5C8200022EA80 /* TomatoWidget */,
+				75181F6B2EF5C8200022EA80 /* Frameworks */,
+				753C9EAF2EF5076E004795E1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		753C9EAF2EF5076E004795E1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				753C9EAE2EF5076E004795E1 /* tomato todo.app */,
+				75181F6A2EF5C8200022EA80 /* TomatoWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		75181F692EF5C8200022EA80 /* TomatoWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 75181F822EF5C8210022EA80 /* Build configuration list for PBXNativeTarget "TomatoWidgetExtension" */;
+			buildPhases = (
+				75181F662EF5C8200022EA80 /* Sources */,
+				75181F672EF5C8200022EA80 /* Frameworks */,
+				75181F682EF5C8200022EA80 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				75181F702EF5C8200022EA80 /* TomatoWidget */,
+			);
+			name = TomatoWidgetExtension;
+			packageProductDependencies = (
+				75F13A892EFE259800A1AD84 /* Auth */,
+				75F13A8B2EFE259800A1AD84 /* Functions */,
+				75F13A8D2EFE259800A1AD84 /* PostgREST */,
+				75F13A8F2EFE259800A1AD84 /* Realtime */,
+				75F13A912EFE259800A1AD84 /* Storage */,
+			);
+			productName = TomatoWidgetExtension;
+			productReference = 75181F6A2EF5C8200022EA80 /* TomatoWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		753C9EAD2EF5076E004795E1 /* tomato todo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 753C9ECF2EF50770004795E1 /* Build configuration list for PBXNativeTarget "tomato todo" */;
+			buildPhases = (
+				753C9EAA2EF5076E004795E1 /* Sources */,
+				753C9EAB2EF5076E004795E1 /* Frameworks */,
+				753C9EAC2EF5076E004795E1 /* Resources */,
+				75181F852EF5C8210022EA80 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				75181F7F2EF5C8210022EA80 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				753C9EB02EF5076E004795E1 /* tomato todo */,
+			);
+			name = "tomato todo";
+			packageProductDependencies = (
+				75F13A7F2EFE257900A1AD84 /* Auth */,
+				75F13A812EFE257900A1AD84 /* Functions */,
+				75F13A832EFE257900A1AD84 /* PostgREST */,
+				75F13A852EFE257900A1AD84 /* Realtime */,
+				75F13A872EFE257900A1AD84 /* Storage */,
+				75F13A932EFE263600A1AD84 /* Supabase */,
+			);
+			productName = "tomato todo";
+			productReference = 753C9EAE2EF5076E004795E1 /* tomato todo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		753C9EA62EF5076E004795E1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					75181F692EF5C8200022EA80 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					753C9EAD2EF5076E004795E1 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+				};
+			};
+			buildConfigurationList = 753C9EA92EF5076E004795E1 /* Build configuration list for PBXProject "tomato todo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 753C9EA52EF5076E004795E1;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				75F13A7E2EFE241500A1AD84 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 753C9EAF2EF5076E004795E1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				753C9EAD2EF5076E004795E1 /* tomato todo */,
+				75181F692EF5C8200022EA80 /* TomatoWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		75181F682EF5C8200022EA80 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		753C9EAC2EF5076E004795E1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		75181F662EF5C8200022EA80 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		753C9EAA2EF5076E004795E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		75181F7F2EF5C8210022EA80 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 75181F692EF5C8200022EA80 /* TomatoWidgetExtension */;
+			targetProxy = 75181F7E2EF5C8210022EA80 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		75181F832EF5C8210022EA80 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PYALJ8QX53;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TomatoWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TomatoWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "charlie-first-apple-app-v1.tomato-todo.TomatoWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		75181F842EF5C8210022EA80 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PYALJ8QX53;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TomatoWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TomatoWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "charlie-first-apple-app-v1.tomato-todo.TomatoWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		753C9ECD2EF50770004795E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = PYALJ8QX53;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		753C9ECE2EF50770004795E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = PYALJ8QX53;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		753C9ED02EF50770004795E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PYALJ8QX53;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "tomato-todo-Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "需要使用麦克风来听取您的语音指令。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "需要识别您的语音指令来控制专注计时。";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.4;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "charlie-first-apple-app-v1.tomato-todo";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		753C9ED12EF50770004795E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PYALJ8QX53;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "tomato-todo-Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "需要使用麦克风来听取您的语音指令。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "需要识别您的语音指令来控制专注计时。";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.4;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "charlie-first-apple-app-v1.tomato-todo";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		75181F822EF5C8210022EA80 /* Build configuration list for PBXNativeTarget "TomatoWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				75181F832EF5C8210022EA80 /* Debug */,
+				75181F842EF5C8210022EA80 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		753C9EA92EF5076E004795E1 /* Build configuration list for PBXProject "tomato todo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				753C9ECD2EF50770004795E1 /* Debug */,
+				753C9ECE2EF50770004795E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		753C9ECF2EF50770004795E1 /* Build configuration list for PBXNativeTarget "tomato todo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				753C9ED02EF50770004795E1 /* Debug */,
+				753C9ED12EF50770004795E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		75F13A7E2EFE241500A1AD84 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		75F13A7F2EFE257900A1AD84 /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 75F13A7E2EFE241500A1AD84 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		75F13A812EFE257900A1AD84 /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 75F13A7E2EFE241500A1AD84 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		75F13A832EFE257900A1AD84 /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 75F13A7E2EFE241500A1AD84 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		75F13A852EFE257900A1AD84 /* Realtime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 75F13A7E2EFE241500A1AD84 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Realtime;
+		};
+		75F13A872EFE257900A1AD84 /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 75F13A7E2EFE241500A1AD84 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		75F13A892EFE259800A1AD84 /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 75F13A7E2EFE241500A1AD84 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		75F13A8B2EFE259800A1AD84 /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 75F13A7E2EFE241500A1AD84 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		75F13A8D2EFE259800A1AD84 /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 75F13A7E2EFE241500A1AD84 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		75F13A8F2EFE259800A1AD84 /* Realtime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 75F13A7E2EFE241500A1AD84 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Realtime;
+		};
+		75F13A912EFE259800A1AD84 /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 75F13A7E2EFE241500A1AD84 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		75F13A932EFE263600A1AD84 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 75F13A7E2EFE241500A1AD84 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 753C9EA62EF5076E004795E1 /* Project object */;
+}
